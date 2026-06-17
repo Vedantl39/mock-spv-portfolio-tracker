@@ -1,3 +1,6 @@
+<img width="1920" height="958" alt="Screenshot 2026-06-17 at 3 35 54 PM" src="https://github.com/user-attachments/assets/53a95eb0-7e50-413e-bba4-335ea8ee9800" />
+<img width="1920" height="952" alt="Screenshot 2026-06-17 at 3 36 17 PM" src="https://github.com/user-attachments/assets/3413887f-a2b1-42e2-ac0e-65f4f22478bb" />
+<img width="1920" height="955" alt="Screenshot 2026-06-17 at 3 36 32 PM" src="https://github.com/user-attachments/assets/ef211918-e76f-48d6-82e3-5d6ae4032137" />
 # Mock SPV Portfolio Tracker
 
 A self-directed learning project simulating Special Purpose Vehicle (SPV) administration in the Irish capital markets context. Built to develop hands-on understanding of the day-to-day work of a Transaction Analyst at a corporate services provider, ahead of applying for roles in this space.
