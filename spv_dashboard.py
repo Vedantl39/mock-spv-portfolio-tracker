@@ -123,12 +123,15 @@ def color_status(val):
         return "background-color: #C6E0B4; color: #375623; font-weight: bold"
     return ""
 
-st.dataframe(
-    display_obligations[["SPV ID", "Annual Return Date (ARD)", "B1 Filing Due", "Next Filing Due", "Days to Deadline", "Status"]].style.applymap(
-        color_status, subset=["Status"]
-    ),
-    use_container_width=True,
-)
+styled_obligations = display_obligations[["SPV ID", "Annual Return Date (ARD)", "B1 Filing Due", "Next Filing Due", "Days to Deadline", "Status"]].style
+
+# Use .map for pandas 2.1+, fall back to .applymap for older versions
+if hasattr(styled_obligations, "map"):
+    styled_obligations = styled_obligations.map(color_status, subset=["Status"])
+else:
+    styled_obligations = styled_obligations.applymap(color_status, subset=["Status"])
+
+st.dataframe(styled_obligations, use_container_width=True)
 
 st.markdown("---")
 
